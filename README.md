@@ -10,9 +10,9 @@
 ### Student Information
 
 - **Student 1:** Fatima Khan
-- **Student 1 ID:** [Enter your ID]
-- **Student 2:** [Enter partner name]
-- **Student 2 ID:** [Enter partner ID]
+- **Student 1 ID:** [CSD241029]
+- **Student 2:** [Rubina Bibi]
+- **Student 2 ID:** [CSD241041]
 
 ## Project Title
 **Student Marks Analysis with a Virtual Environment and NumPy**
